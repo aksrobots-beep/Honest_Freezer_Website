@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { Mail, Phone, MapPin } from "lucide-react";
+import akLogo from "@/assets/ak-logo.png";
 
 const Footer = () => {
   return (
@@ -8,11 +9,8 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           {/* Brand */}
           <div className="space-y-4">
-            <div className="flex items-center gap-2">
-              <div className="w-10 h-10 rounded-xl bg-primary-foreground flex items-center justify-center">
-                <span className="text-foreground font-bold text-lg">HF</span>
-              </div>
-              <span className="font-bold text-xl">Honest Freezer</span>
+            <div className="flex items-center gap-3">
+              <img src={akLogo} alt="AK Success Robotics" className="h-10 w-auto brightness-0 invert" />
             </div>
             <p className="text-primary-foreground/70 text-sm leading-relaxed">
               Smart, secure, and simple ice cream vending solutions for modern businesses. 
@@ -66,7 +64,7 @@ const Footer = () => {
         {/* Bottom Bar */}
         <div className="border-t border-primary-foreground/10 mt-12 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-primary-foreground/50">
-            <p>© 2024 AK Success Sdn Bhd. All rights reserved.</p>
+            <p>© 2026 AK Success Sdn Bhd. All rights reserved.</p>
             <div className="flex gap-6">
               <Link to="/privacy" className="hover:text-primary-foreground transition-colors">Privacy Policy</Link>
               <Link to="/privacy#cctv" className="hover:text-primary-foreground transition-colors">CCTV Notice</Link>

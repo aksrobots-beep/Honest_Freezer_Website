@@ -2,7 +2,8 @@ import { Link } from "react-router-dom";
 import Layout from "@/components/Layout";
 import { Button } from "@/components/ui/button";
 import { QrCode, CreditCard, ThumbsUp, Smartphone, ArrowRight, CheckCircle2 } from "lucide-react";
-import scanPayment from "@/assets/scan-payment.jpg";
+import scanQrIllustration from "@/assets/scan-qr-illustration.png";
+import iceCreamMascot from "@/assets/ice-cream-mascot.png";
 
 const HowItWorks = () => {
   const steps = [
@@ -111,9 +112,9 @@ const HowItWorks = () => {
         <div className="container-section">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="rounded-3xl overflow-hidden shadow-2xl">
-              <img src={scanPayment} alt="Scanning QR code for payment" className="w-full h-auto" />
+              <img src={scanQrIllustration} alt="Scanning QR code for payment" className="w-full h-auto" />
             </div>
-            <div className="space-y-6">
+            <div className="space-y-6 relative">
               <h2 className="text-3xl font-bold">Seamless Payment Experience</h2>
               <p className="text-lg text-muted-foreground">
                 Our payment system is designed with simplicity in mind. Whether you're tech-savvy 
@@ -132,6 +133,10 @@ const HowItWorks = () => {
                     <span className="text-sm font-medium">{method}</span>
                   </div>
                 ))}
+              </div>
+              {/* Floating mascot */}
+              <div className="absolute -bottom-16 -right-8 w-24 h-24 hidden lg:block">
+                <img src={iceCreamMascot} alt="" className="w-full h-full object-contain animate-float" />
               </div>
             </div>
           </div>
