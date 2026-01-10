@@ -2,6 +2,7 @@ import { Link, useLocation } from "react-router-dom";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
+import akLogo from "@/assets/ak-logo.png";
 
 const navLinks = [
   { name: "Home", path: "/" },
@@ -23,11 +24,9 @@ const Navbar = () => {
       <div className="container-section">
         <div className="flex items-center justify-between h-16 lg:h-20">
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-2">
-            <div className="w-10 h-10 rounded-xl bg-primary flex items-center justify-center">
-              <span className="text-primary-foreground font-bold text-lg">HF</span>
-            </div>
-            <span className="font-bold text-xl text-foreground">Honest Freezer</span>
+          <Link to="/" className="flex items-center gap-3">
+            <img src={akLogo} alt="AK Success Robotics" className="h-10 w-auto" />
+            <span className="font-bold text-lg text-foreground hidden sm:block">Honest Freezer</span>
           </Link>
 
           {/* Desktop Nav */}

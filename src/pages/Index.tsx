@@ -15,9 +15,13 @@ import {
   ThumbsUp,
   ArrowRight,
   CheckCircle2,
-  Eye
+  Eye,
+  Gift,
+  Sparkles
 } from "lucide-react";
-import heroFreezer from "@/assets/hero-freezer.jpg";
+import freezerProduct from "@/assets/freezer-product.jpg";
+import iceCreamMascot from "@/assets/ice-cream-mascot.png";
+import birthdayCake from "@/assets/birthday-cake.png";
 
 const Index = () => {
   return (
@@ -52,7 +56,7 @@ const Index = () => {
                   </Button>
                 </Link>
               </div>
-              <div className="flex items-center gap-6 pt-4">
+              <div className="flex items-center gap-6 pt-4 flex-wrap">
                 <div className="flex items-center gap-2 text-sm text-muted-foreground">
                   <CheckCircle2 className="w-5 h-5 text-success" />
                   No staff required
@@ -70,7 +74,7 @@ const Index = () => {
             <div className="relative animate-fade-up" style={{ animationDelay: "0.2s" }}>
               <div className="relative rounded-3xl overflow-hidden shadow-2xl">
                 <img 
-                  src={heroFreezer} 
+                  src={freezerProduct} 
                   alt="Honest Freezer - Smart Ice Cream Vending Machine" 
                   className="w-full h-auto"
                 />
@@ -84,6 +88,56 @@ const Index = () => {
                   <div>
                     <p className="font-semibold text-sm">100% Secure</p>
                     <p className="text-xs text-muted-foreground">CCTV Monitored</p>
+                  </div>
+                </div>
+              </div>
+              {/* Mascot floating */}
+              <div className="absolute -top-4 -right-4 w-24 h-24 animate-float" style={{ animationDelay: "0.5s" }}>
+                <img src={iceCreamMascot} alt="Ice Cream Mascot" className="w-full h-full object-contain" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Coming Soon - Birthday Cake Promo */}
+      <section className="py-12 bg-gradient-to-r from-primary/10 via-accent/10 to-primary/10">
+        <div className="container-section">
+          <div className="relative bg-card rounded-3xl p-8 lg:p-12 shadow-xl overflow-hidden animate-pulse-glow">
+            <div className="absolute top-0 right-0 w-64 h-64 opacity-20">
+              <Sparkles className="w-full h-full text-primary" />
+            </div>
+            <div className="grid lg:grid-cols-2 gap-8 items-center">
+              <div className="space-y-6">
+                <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/20 text-primary text-sm font-bold">
+                  <Gift className="w-4 h-4" />
+                  COMING SOON
+                </div>
+                <h2 className="text-3xl md:text-4xl font-bold">
+                  FREE 7-Inch <span className="gradient-text">Birthday Cake!</span>
+                </h2>
+                <p className="text-lg text-muted-foreground">
+                  Celebrate your special day with a complimentary birthday cake from Honest Freezer. 
+                  Stay tuned for our exciting birthday promotion!
+                </p>
+                <div className="flex items-center gap-4">
+                  <Link to="/contact">
+                    <Button variant="hero" size="lg">
+                      Get Notified
+                      <ArrowRight className="w-4 h-4" />
+                    </Button>
+                  </Link>
+                </div>
+              </div>
+              <div className="flex justify-center">
+                <div className="relative">
+                  <img 
+                    src={birthdayCake} 
+                    alt="Free Birthday Cake Promotion" 
+                    className="w-64 h-64 object-contain animate-float"
+                  />
+                  <div className="absolute -top-2 -right-2 bg-accent text-accent-foreground px-3 py-1 rounded-full text-sm font-bold animate-pulse">
+                    FREE!
                   </div>
                 </div>
               </div>
@@ -215,6 +269,10 @@ const Index = () => {
                     ))}
                   </ul>
                 </div>
+              </div>
+              {/* Floating mascot */}
+              <div className="absolute -bottom-8 -right-8 w-32 h-32">
+                <img src={iceCreamMascot} alt="" className="w-full h-full object-contain animate-float" />
               </div>
             </div>
           </div>
