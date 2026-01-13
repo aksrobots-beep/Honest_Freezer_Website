@@ -1,73 +1,91 @@
-# Welcome to your Lovable project
+# Honest Freezer
 
-## Project info
+Smart vending solution website for AK Success Sdn Bhd.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## About
 
-## How can I edit this code?
+Honest Freezer is a smart ice cream/frozen food vending solution that enables:
+- 24/7 unmanned operation
+- QR code payments
+- CCTV-monitored transparent transactions
+- Real-time inventory management
 
-There are several ways of editing your application.
+## Tech Stack
 
-**Use Lovable**
+- **React 18** with TypeScript
+- **Vite** for fast development
+- **Tailwind CSS** for styling
+- **shadcn/ui** for UI components
+- **React Router** for navigation
+- **EmailJS** for contact forms
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## Getting Started
 
-Changes made via Lovable will be committed automatically to this repo.
+### Prerequisites
 
-**Use your preferred IDE**
+- Node.js 18+ 
+- npm or yarn
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+### Installation
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+```bash
+# Install dependencies
+npm install
 
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# Start development server
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+The app will be available at `http://localhost:8080`
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+### Build for Production
 
-**Use GitHub Codespaces**
+```bash
+npm run build
+```
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## Project Structure
 
-## What technologies are used for this project?
+```
+src/
+├── assets/          # Images and static files
+├── components/      # Reusable components
+│   ├── ui/          # shadcn/ui components
+│   ├── Navbar.tsx
+│   ├── Footer.tsx
+│   └── Layout.tsx
+├── hooks/           # Custom React hooks
+├── lib/             # Utilities and config
+│   ├── utils.ts
+│   └── emailConfig.ts
+├── pages/           # Page components
+│   ├── Index.tsx
+│   ├── About.tsx
+│   ├── Contact.tsx
+│   ├── Features.tsx
+│   ├── HowItWorks.tsx
+│   ├── Pricing.tsx
+│   ├── Product.tsx
+│   └── UseCases.tsx
+└── main.tsx         # App entry point
+```
 
-This project is built with:
+## Email Configuration
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+To enable direct email sending (without mailto fallback):
 
-## How can I deploy this project?
+1. Create an account at [EmailJS](https://www.emailjs.com/)
+2. Set up your email service and templates
+3. Update `src/lib/emailConfig.ts` with your credentials
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+## Contact
 
-## Can I connect a custom domain to my Lovable project?
+**AK Success Sdn Bhd**
+- Office: +603 8011 4848
+- Mobile: +6012-206 0159
+- Address: 16, Latitude, Jalan Subang 7, Taman Industri Subang, 47500 Subang Jaya, Selangor
+- Website: [aksuccess.com.my](https://www.aksuccess.com.my/)
 
-Yes, you can!
+## License
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+© 2026 AK Success Sdn Bhd. All rights reserved.
